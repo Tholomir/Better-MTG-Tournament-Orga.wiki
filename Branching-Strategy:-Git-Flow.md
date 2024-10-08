@@ -380,16 +380,6 @@ By adhering to this **Git Flow Branching Strategy**, your team can ensure a stru
 
 ---
 
-## Visual Representation
-
-For a visual overview of the Git Flow branching model, refer to the diagram below:
-
-![Git Flow Diagram](https://nvie.com/img/git-model@2x.png)
-
-*Figure: Git Flow Branching Model*
-
----
-
 ## Implementation Steps
 
 1. **Initialize the Repository**
