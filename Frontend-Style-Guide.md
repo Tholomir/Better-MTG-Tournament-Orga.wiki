@@ -61,3 +61,27 @@ To ensure consistency and ease of maintenance, define the color palette using CS
   --color-light-gray: #F2F2F2;
   --color-dark-gray: #333333;
 }
+```
+
+## Typography
+Consistent typography enhances readability and creates a unified look across the application.
+
+### Font Family
+Primary Font: _Roboto_
+
+```css
+body {
+  font-family: 'Roboto', sans-serif;
+}
+```
+
+### Font Weights
+
+| Weight   |      Usage    |
+|----------|:-------------:|
+| 400 |  Regular text |
+| 500 |    Medium emphasis |
+| 700 | Bold emphasis, headings |
+
+### Font Sizes
+Use a modular scale for consistency. Below is the recommended scale:
