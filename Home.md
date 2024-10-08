@@ -2,8 +2,6 @@
 
 Welcome to the **Tournament Management System** Wiki! This repository serves as the central hub for all documentation related to our web-based application designed to streamline and enhance the organization of competitive draft tournaments for six participants.
 
-![TournamentOrgaApp_icon](https://github.com/user-attachments/assets/46fe015a-eee2-4d61-ab16-f976daa853a2)
-
 ---
 
 ## Table of Contents
