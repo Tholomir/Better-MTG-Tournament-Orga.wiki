@@ -27,6 +27,8 @@ Welcome to the **Tournament Management System** Wiki! This repository serves as 
 
 The **Tournament Management System** is a web-based application designed to facilitate and streamline the organization of competitive draft tournaments for six participants. Whether you're hosting a local gaming event, a community competition, or an online tournament, this system ensures a fair, efficient, and enjoyable experience for both organizers and players.
 
+![image](https://github.com/user-attachments/assets/023eaa07-f87b-432c-a994-dc3ebe0ce828)
+
 ---
 
 ## Key Features
