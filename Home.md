@@ -29,6 +29,8 @@ The **Tournament Management System** is a web-based application designed to faci
 
 ![image](https://github.com/user-attachments/assets/023eaa07-f87b-432c-a994-dc3ebe0ce828)
 
+![image](https://github.com/user-attachments/assets/6cc10467-d9ae-4120-b368-803e04525d65)
+
 ---
 
 ## Key Features
